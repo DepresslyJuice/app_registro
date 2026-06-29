@@ -9,5 +9,5 @@ export const seguridadDS = (): TypeOrmModuleOptions => ({
   database: process.env.SEGURIDAD_DB_NAME,
   synchronize: false,
   logging: true,
-  ssl: { rejectUnauthorized: false },
+  // ssl: { rejectUnauthorized: false },
 });

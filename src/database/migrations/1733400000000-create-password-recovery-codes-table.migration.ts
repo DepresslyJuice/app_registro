@@ -1,6 +1,6 @@
 import { MigrationInterface, QueryRunner, Table, TableForeignKey } from 'typeorm';
 
-export class CreatePasswordRecoveryCodesTable1234567890123
+export class CreatePasswordRecoveryCodesTable1733400000000
   implements MigrationInterface
 {
   public async up(queryRunner: QueryRunner): Promise<void> {

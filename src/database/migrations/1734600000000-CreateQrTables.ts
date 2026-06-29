@@ -58,8 +58,7 @@ export class CreateQrTables1734600000000 implements MigrationInterface {
                     name: "id_usuario_qr",
                     type: "uuid",
                     isPrimary: true,
-                    isGenerated: true,
-                    generationStrategy: "uuid"
+                    default: "gen_random_uuid()"
                 },
                 {
                     name: "id_usuario",

@@ -29,7 +29,7 @@ import { TipoQr } from '@/modules/qr/entities/tipo-qr.entity';
         database: config.get<string>('SEGURIDAD_DB_NAME'),
         synchronize: false,
         logging: true,
-        ssl: { rejectUnauthorized: false },
+        // ssl: { rejectUnauthorized: false },
         entities: [Usuario, Rol, Permiso, Token, Sesion, PasswordRecoveryCode, UsuarioQr, TipoQr],
       }),
     }),
